@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.env
+env.txt
+kaggle.json
+.DS_Store
+*.mp4
+data/parking_history.csv
